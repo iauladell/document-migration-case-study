@@ -6,7 +6,15 @@ Data modelling · document management · workflow design
 
 I prepared this case for a selection process in a company that makes software for life sciences. I had to understand a customer, design the solution, configure it and present it with a live demo. It is the same kind of problem as my thesis: papers that need to become data.
 
-The customer and all its data are fictional. This page is my own summary of my design, without the statement of the exercise or the material of the company.
+The customer and all its data are fictional. This is my own design, without the statement of the exercise. In the slides I also removed the name of the company from the headers, and the sample document that they gave me.
+
+## The presentation
+
+**[See the 12 slides (PDF)](docs/slides.pdf)**. After them I did a live demo.
+
+<a href="docs/slides.pdf"><img src="images/slides.jpg" alt="Four slides: the situation of the customer, the relationship between document and plant, the fields of a plant, and the import workflow" width="760"></a>
+
+The small screenshots in the slides are from my own configuration for the demo.
 
 ## The situation
 
